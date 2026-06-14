@@ -1,5 +1,6 @@
 # DDPM-from-scratch-MNIST-
 Minimal Diffusion Model Implementation in PyTorch
+
 This project implements a minimal Denoising Diffusion Probabilistic Model (DDPM) from scratch using PyTorch, trained on MNIST without relying on high-level diffusion libraries.
 
 The goal is educational: to clearly expose the forward diffusion process, noise schedule design, neural noise prediction model, and reverse sampling procedure.
